@@ -101,10 +101,12 @@ export default function Home() {
 
       <section className="relative overflow-hidden min-h-[85vh] flex items-center">
         <div className="absolute inset-0 opacity-20">
-          <img
+          <Image
             src="/background.png"
             alt="Hero background"
-            className="h-full w-full object-cover"
+            fill
+            className="object-cover"
+            priority
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-neutral-950/50" />

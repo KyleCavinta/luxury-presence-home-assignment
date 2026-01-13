@@ -102,7 +102,7 @@ export default function Home() {
       <section className="relative overflow-hidden min-h-[85vh] flex items-center">
         <div className="absolute inset-0 opacity-20">
           <Image
-            src="/background.png"
+            src="/Background.png"
             alt="Hero background"
             fill
             className="object-cover"
